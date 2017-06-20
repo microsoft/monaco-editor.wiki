@@ -1,5 +1,3 @@
-# Monaco Editor End-User Accessibility Guide
-
 This page describes the features the Monaco Editor has to help make the editor accessible to all users.
 
 > This page documents the default Monaco Editor settings and behaviour. Various editor integrators might choose to change or tweak certain editor behaviours, in which case it is best to consult their documentation.
