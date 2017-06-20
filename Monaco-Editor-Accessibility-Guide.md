@@ -8,7 +8,7 @@ This page describes the features the Monaco Editor has to help make the editor a
 
 ## Keyboard Navigation
 
-The Monaco Editor will provide an exhaustive list of commands in the **Command Palette** (<kbd>F1</kbd> or <kbd>Alt</kbd>+<kbd>F1</kbd> on Internet Explorer), so you can use the editor without using the mouse. The **Command Palette* can also be invoked from the editor's context menu.
+The Monaco Editor will provide an exhaustive list of commands in the **Command Palette** (<kbd>F1</kbd> or <kbd>Alt</kbd>+<kbd>F1</kbd> on Internet Explorer), so you can use the editor without using the mouse. The **Command Palette** can also be invoked from the editor's context menu.
 
 ## Tab Trapping
 
