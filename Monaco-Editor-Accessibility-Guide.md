@@ -24,7 +24,7 @@ The Monaco Editor supports screen readers in the editor using a strategy based o
 
 The **Go to Next/Previous Error or Warning** actions (<kbd>F8</kbd> and <kbd>Shift</kbd>+<kbd>F8</kbd>) allow screen readers to announce the error or warning messages.
 
-When the suggestions pop up, they will get announced to screen readers. It is possible to navigate the suggestions using <kbd>Ctrl</kbd>+<kbd>Up</kbd> and <kbd>Ctrl</kbd>+<kbd>Down</kbd>, you can dismiss the suggestions with <kbd>Shift</kbd>+<kbd>Escape</kbd>. These alternative keybindings allow various Screen Reader software to remain in focus mode.
+When the suggestions pop up, they will get announced to screen readers. It is possible to navigate the suggestions using <kbd>Ctrl</kbd>+<kbd>Up</kbd> and <kbd>Ctrl</kbd>+<kbd>Down</kbd>, you can dismiss the suggestions with <kbd>Shift</kbd>+<kbd>Escape</kbd>. These alternative keybindings allow various Screen Reader software to remain in focus mode. If a suggestion has additional details, this will be read out and it is possible to read the additional details by pressing <kbd>Ctrl</kbd>+<kbd>Space</kbd>.
 
 ## Accessibility Help
 
