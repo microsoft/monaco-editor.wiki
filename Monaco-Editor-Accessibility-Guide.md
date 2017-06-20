@@ -2,13 +2,13 @@ This page describes the features the Monaco Editor has to help make the editor a
 
 > This page documents the default Monaco Editor settings and behaviour. Various editor integrators might choose to change or tweak certain editor behaviours, in which case it is best to consult their documentation.
 
-## High Contrast Theme
-
-[TODO]
-
 ## Keyboard Navigation
 
 The Monaco Editor will provide an exhaustive list of commands in the **Command Palette** (<kbd>F1</kbd> or <kbd>Alt</kbd>+<kbd>F1</kbd> on Internet Explorer), so you can use the editor without using the mouse. The **Command Palette** can also be invoked from the editor's context menu.
+
+## High Contrast Theme
+
+The command **Toggle High Contrast Theme** in the **Command Palette** will toggle the use of the high contrast theme for the editor.
 
 ## Tab Trapping
 
