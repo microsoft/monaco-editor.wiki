@@ -14,11 +14,17 @@ This page describes the features the Monaco Editor has to help make the editor a
 
 The Monaco Editor will provide an exhaustive list of commands in the Command Palette (F1 or Alt+F1 on Internet Explorer), so you can use the editor without using the mouse. The Command Palette can also be invoked from the editor's context menu.
 
+<p align="center"><img width="503" alt="Screen shot of the Command Palette" src="https://user-images.githubusercontent.com/5047891/27740036-e7b27d50-5db0-11e7-8a25-7ef9c6169ba1.png"></p>
+
 ## High Contrast
 
-On Edge, the Monaco Editor will automatically adjust to respect the High Contrast Theme chosen in Windows.
+On Edge, the Monaco Editor will automatically adjust to respect the High Contrast Theme and colors chosen in Windows:
 
-The command "Toggle High Contrast Theme" (in the Command Palette) will toggle the use of the high contrast theme for the editor, and works in any browser and Operating System.
+<p align="center"><img width="804" alt="Screen shot of the Editor on Edge when Windows is set to a High Contrast Theme" src="https://user-images.githubusercontent.com/5047891/27740226-8fe4297e-5db1-11e7-9913-db79625ee5f9.png"></p>
+
+The command "Toggle High Contrast Theme" (in the Command Palette) will toggle the use of the high contrast theme for the editor, and works in any browser and Operating System:
+
+<p align="center"><img width="807" alt="Screen shot of the Editor configured with the High Contrast Theme" src="https://user-images.githubusercontent.com/5047891/27740292-d834f758-5db1-11e7-9cfc-c313c43dfd3e.png"></p>
 
 ## Tab Trapping
 
