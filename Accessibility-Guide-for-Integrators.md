@@ -22,8 +22,8 @@ Set the option `ariaLabel` to a short and friendly description (e.g. a filename)
 
 ---
 
-#### 4. Recommend your NVDA users to install this plugin if they use Chrome
-> When using NVDA on Windows, we recommend to install [this plugin](https://files.derekriemer.com/globalEditorTimer-1.0.nvda-addon) from [Derek Riemer](https://github.com/derekriemer), which increases NVDA's timeout for receiving a caret move event from 30ms to 200ms. This plugin will no longer be needed when NVDA ships a new version [where the built-in timeout is increased from 30ms to 100ms](https://github.com/nvaccess/nvda/pull/7201).
+#### 4. Recommend your NVDA users to update to NVDA 2017.3 or higher
+> NVDA 2017.3 increases NVDA's timeout for receiving a caret move event from 30ms to 100ms. This version is the first one [where the built-in timeout is increased from 30ms to 100ms](https://github.com/nvaccess/nvda/pull/7201).
 
 ---
 
