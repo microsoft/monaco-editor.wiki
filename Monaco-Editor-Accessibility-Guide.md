@@ -49,7 +49,7 @@ The "Go to Next/Previous Difference" actions (F7 and Shift+F7), when in a diff e
 
 When in an editable editor, and when the suggestions pop up, they will get announced to screen readers. It is possible to navigate the suggestions using Ctrl+Up and Ctrl+Down (as well as Arrow Up and Arrow Down), you can dismiss the suggestions with Escape or Shift+Escape. These alternative keybindings allow various Screen Reader software to remain in focus mode. If a suggestion has additional details, this will be read out and it is possible to read the additional details by pressing Ctrl+Space.
 
- Find
+## Find
 
 When the Find widget is open, you can toggle its matching options with these keyboard shortcuts:
 
