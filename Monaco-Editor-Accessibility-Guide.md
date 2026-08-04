@@ -16,6 +16,14 @@ The Monaco Editor will provide an exhaustive list of commands in the Command Pal
 
 <p align="center"><img width="805" alt="Screen shot of the Command Palette" src="https://user-images.githubusercontent.com/5047891/27740476-6ffa4ee4-5db2-11e7-934d-da89fca68475.png"></p>
 
+### Find
+
+When the Find widget is open, you can toggle its matching options with these keyboard shortcuts:
+
+- Match Case: Alt+C on Windows and Linux; Command+Option+C on macOS.
+- Match Whole Word: Alt+W on Windows and Linux; Command+Option+W on macOS.
+- Use Regular Expression: Alt+R on Windows and Linux; Command+Option+R on macOS.
+
 ## High Contrast
 
 On Edge, the Monaco Editor will automatically adjust to respect the High Contrast Theme and colors chosen in Windows:
